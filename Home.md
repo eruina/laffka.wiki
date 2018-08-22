@@ -9,7 +9,7 @@ Many would do perfectly fine with own small shop hidden somewhere in __onion lan
 
 Well, here it is, my solution - **Laffka**. Most important Laffkas feature is that one doesnt need daemons or blockchain to receive payments.
 
-Payments go to the publcic bitcoin addresses, while private keys are stored in sqlite database, and can be later sweeped from any selfrespectable bitcoin wallet there are.
+Payments go to the public bitcoin addresses, while private keys are stored in sqlite database, and can be later sweeped from any selfrespectable bitcoin wallet there are.
 
 Bitcoin public and private addresses are generated from mnemonics in [__/app/config.py__ ](app/configuration.py),Remember, you HAVE to edit this file in order to run Laffka.
 
