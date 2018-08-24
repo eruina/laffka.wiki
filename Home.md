@@ -1,6 +1,6 @@
 ![Laffka banner](https://raw.githubusercontent.com/eruina/laffka/master/app/static/img/banner.png)
 
-## 1. Introduction
+## 1. [Introduction](https://github.com/eruina/laffka/wiki#introduction)
 ## 2. [Installation](https://github.com/eruina/laffka/wiki/Installation)
 
 ## Introduction
