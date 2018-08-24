@@ -1,4 +1,8 @@
 ![Laffka banner](https://raw.githubusercontent.com/eruina/laffka/master/app/static/img/banner.png)
+
+## 1. Introduction
+## 2. [Installation](https://github.com/eruina/laffka/wiki/Installation)
+
 ## Introduction
 Hello and welcome to **Laffka**, simple python store written in python+flask,
 Application was developed with hidden service in mind after realisation, that customers cant withdraw money from [Valhalla market](valhallaxmn3fydu.onion), only vendors can.
