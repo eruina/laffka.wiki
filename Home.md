@@ -15,3 +15,11 @@ Bitcoin public and private addresses are generated from mnemonics in [__/app/con
 
 
 What **Laffka** does?
+
+Laffka is simple way to list your stuff in .onion land of Tor. After sale has been made, vendor swipes private Wif keys into own wallet, like [Electrum](https://electrum.org/#home)
+
+![Wif keys from Laffka console for sweeping](https://i.redd.it/pk1ue68bjge11.png)
+
+![Sweeping into Electrum](https://i.redd.it/ww4yfzdijid11.png)
+
+![Sweeping, part 2](https://i.redd.it/qmxol8g5hid11.png)
