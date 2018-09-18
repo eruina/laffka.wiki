@@ -8,4 +8,6 @@ From own experience can say, that installing on **Centos 7.4** provided by [Evol
 4. ```yum -y install python36u-pip``` and finally we need **pip** for aquired python.
 5. ```git clone https://github.com/eruina/laffka.git``` we need clone **Laffka** in order to use it, of course.
 6. ```cd laffka```
-7. ```pip3.6 install -r requirements.txt``` for Laffka, we need next python packages: [requests](http://docs.python-requests.org/en/master/),[Flask](http://flask.pocoo.org/),[Flask-APScheduler](https://github.com/viniciuschiele/flask-apscheduler), [Flask-WTF](https://flask-wtf.readthedocs.io/en/stable/), [bitmerchant](https://github.com/sbuss/bitmerchant),[Flask-Login](https://flask-login.readthedocs.io/en/latest/), [Flask-Session](https://pythonhosted.org/Flask-Session/), [waitress](https://docs.pylonsproject.org/projects/waitress/en/latest/)
+7. ```pip3.6 install -r requirements.txt``` for Laffka, we need next python packages listed in **requirements.txt**: [requests](http://docs.python-requests.org/en/master/),[Flask](http://flask.pocoo.org/),[Flask-APScheduler](https://github.com/viniciuschiele/flask-apscheduler), [Flask-WTF](https://flask-wtf.readthedocs.io/en/stable/), [bitmerchant](https://github.com/sbuss/bitmerchant),[Flask-Login](https://flask-login.readthedocs.io/en/latest/), [Flask-Session](https://pythonhosted.org/Flask-Session/), [waitress](https://docs.pylonsproject.org/projects/waitress/en/latest/)
+
+Excellent, now we have system and **Laffka** ready. We we would need to install and setup tor, but about that later.
