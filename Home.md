@@ -2,6 +2,7 @@
 
 ## 1. [Introduction](https://github.com/eruina/laffka/wiki#introduction)
 ## 2. [Installation](https://github.com/eruina/laffka/wiki/Installation)
+## 3. [Finding own .onion and setting vanity hiddenservice](https://github.com/eruina/laffka/wiki/Finding-and-setting-own-.onion)
 
 ## Introduction
 Hello and welcome to **Laffka**, simple python store written in python+flask,
